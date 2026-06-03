@@ -1,0 +1,38 @@
+[
+    {
+        "action": "Diagnosis Extraction",
+        "result": "1) ACUTE GASTROENTERITIS WITH DEHYDRATION\n2) URINARY TRACT INFECTION"
+    },
+    {
+        "action": "Pending Results Extraction",
+        "result": [
+            "Urine Culture and Sensitivity Report Awaited",
+            "One or more reports are pending review"
+        ]
+    },
+    {
+        "action": "Discharge Condition Extraction",
+        "result": "Hemodynamically stable"
+    },
+    {
+        "action": "Medication Extraction",
+        "result": [
+            "Hemodynamically stable",
+            "| | TAB. RACIPER 40MG | 1-0-0 7 DAYS",
+            "TAB, EMESET 3 DAYS",
+            "= TAB M STRONG J 1-0-0 IS DAYS",
+            "TAB. ENTR\u00a2 \u201810 -] 3 DAYS",
+            "Zz TAB. MEFTAL SPAS ITABSOS | 4TABLETS",
+            "NE : All injections to be initiated by persons administering and witnessing Ato Ao on",
+            "Taba Lat rhea"
+        ]
+    },
+    {
+        "action": "Missing Field Check",
+        "result": []
+    },
+    {
+        "action": "Conflict Detection",
+        "result": []
+    }
+]

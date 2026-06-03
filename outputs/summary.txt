@@ -1,0 +1,21 @@
+
+DISCHARGE SUMMARY
+
+Diagnosis:
+1) ACUTE GASTROENTERITIS WITH DEHYDRATION
+2) URINARY TRACT INFECTION
+
+Pending Results:
+['Urine Culture and Sensitivity Report Awaited', 'One or more reports are pending review']
+
+Discharge Condition:
+Hemodynamically stable
+
+Medications:
+['Hemodynamically stable', '| | TAB. RACIPER 40MG | 1-0-0 7 DAYS', 'TAB, EMESET 3 DAYS', '= TAB M STRONG J 1-0-0 IS DAYS', 'TAB. ENTR¢ ‘10 -] 3 DAYS', 'Zz TAB. MEFTAL SPAS ITABSOS | 4TABLETS', 'NE : All injections to be initiated by persons administering and witnessing Ato Ao on', 'Taba Lat rhea']
+
+Missing Fields:
+[]
+
+Conflicts:
+[]
